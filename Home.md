@@ -4,22 +4,54 @@
 
 [使用有道翻译点此](https://github.com/wensonsmith/YoudaoTranslator/wiki/%E8%8E%B7%E5%8F%96%E6%9C%89%E9%81%93%E7%BF%BB%E8%AF%91-Key-%E4%B8%8E-Secret)
 
-[使用百度翻译点此]()
+[使用百度翻译点此](https://github.com/wensonsmith/YoudaoTranslator/wiki/%E8%8E%B7%E5%8F%96%E7%99%BE%E5%BA%A6%E7%BF%BB%E8%AF%91-Key-%E4%B8%8E-Secret)（不推荐使用！）
 
 ## 三、配置 Workflow
 
-1. 配置 Key 与 Secret
+### 1. 配置环境变量
 
-2. 配置Platform
+注意事项
 
-3. 配置快捷建
+- key 对应的是应用ID（AppId）
+
+- secret 对应的是应用密钥（Secret）
+
+- platform 必填，值为 Youdao 或 Baidu
+
+
+![image.png](https://s2.loli.net/2022/01/03/sHdpVe4YMWBThxi.png)
+
+
+![image.png](https://s2.loli.net/2022/01/03/nlMBCx4RH81Ytq5.png)
+
+
+
+
+### 2. 配置快捷建
+
+![image.png](https://s2.loli.net/2022/01/03/Cv9xr7IRJhfnekp.png)
+
+推荐设置为 双击 `Alt`
+
+![image.png](https://s2.loli.net/2022/01/03/A53NgK9LZUE7enr.png)
+
 
 ## 四、常见问题
 
-1. 提示无效的 ID
+###1. 提示无效的 ID
 
-2. 网络错误
+请检查是否正确配置了环境变量的 key 与 secret
 
-3. 无法启动
+### 2. 网络错误
 
-4. 双击无法获取选中文本
+请检查是否被防火墙给禁止访问网络，亦或是受到科学上网软件的干扰
+
+### 3. 无法启动
+
+请先右键 Workflow - Open in finder , 然后双击 runtime 中的 txiki 文件，让其运行一次 #
+
+### 4. 双击无法获取选中文本
+
+请在系统设置找到 Security & Privacy - Accessibility 中检查 Alfred 是否已勾选
+
+![](https://user-images.githubusercontent.com/6301454/69488486-bf972300-0ea4-11ea-84d2-d023a1e0920a.png)
