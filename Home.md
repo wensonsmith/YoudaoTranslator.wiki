@@ -1,5 +1,10 @@
 ## 一、下载安装Workflow
 
+由于 Mac 默认[安全策略](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)， runtime 中附带的 txiki 在首次使用 workflow 时有可能无法正常启动。
+ 
+需要找到实际 workflow 的安装目录（右键 workflow 并点击 Open in Finder），然后打开 runtime 文件夹，按住 `ctrl` 点击 `txiki`，打开成功后直接关掉终端即可。
+后续就可以正常使用啦 🎉🎉🎉
+
 ## 二、获取 Key 与 Secret
 
 [使用有道翻译点此](https://github.com/wensonsmith/YoudaoTranslator/wiki/%E8%8E%B7%E5%8F%96%E6%9C%89%E9%81%93%E7%BF%BB%E8%AF%91-Key-%E4%B8%8E-Secret)
