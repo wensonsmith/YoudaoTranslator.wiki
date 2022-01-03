@@ -9,7 +9,7 @@
 
 [使用有道翻译点此](https://github.com/wensonsmith/YoudaoTranslator/wiki/%E8%8E%B7%E5%8F%96%E6%9C%89%E9%81%93%E7%BF%BB%E8%AF%91-Key-%E4%B8%8E-Secret)
 
-[使用百度翻译点此](https://github.com/wensonsmith/YoudaoTranslator/wiki/%E8%8E%B7%E5%8F%96%E7%99%BE%E5%BA%A6%E7%BF%BB%E8%AF%91-Key-%E4%B8%8E-Secret)（不推荐使用！）
+[使用百度翻译点此](https://github.com/wensonsmith/YoudaoTranslator/wiki/%E8%8E%B7%E5%8F%96%E7%99%BE%E5%BA%A6%E7%BF%BB%E8%AF%91-Key-%E4%B8%8E-Secret)（不推荐使用！这个我适配完就蚌埠住了，百度翻译返回的结果太少了 = =# ）
 
 ## 三、配置 Workflow
 
