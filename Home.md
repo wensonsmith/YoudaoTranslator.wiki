@@ -5,6 +5,16 @@
 需要找到实际 workflow 的安装目录（右键 workflow 并点击 Open in Finder），然后打开 runtime 文件夹，按住 `ctrl` 点击 `txiki`，打开成功后直接关掉终端即可。
 后续就可以正常使用啦 🎉🎉🎉
 
+如果遇到无法验证开发者的问题
+
+![image.png](https://s2.loli.net/2022/02/09/8mCBaFP6IhWJK5O.png)
+
+需要打开 系统设置-安全， 在安全里允许 txiki 运行即可。
+
+![image.png](https://s2.loli.net/2022/02/09/GVucXoHpBzvlg8I.png)
+
+
+
 ## 二、获取 Key 与 Secret
 
 [使用有道翻译点此](https://github.com/wensonsmith/YoudaoTranslator/wiki/%E8%8E%B7%E5%8F%96%E6%9C%89%E9%81%93%E7%BF%BB%E8%AF%91-Key-%E4%B8%8E-Secret)
