@@ -70,3 +70,7 @@
 请在系统设置找到 Security & Privacy - Accessibility 中检查 Alfred 是否已勾选
 
 ![](https://user-images.githubusercontent.com/6301454/69488486-bf972300-0ea4-11ea-84d2-d023a1e0920a.png)
+
+同时检查快捷键的设置是否正确
+
+![](https://github.com/wensonsmith/YoudaoTranslator/assets/20558822/973f7786-0bee-4b22-a4a2-e2f0af676446)
